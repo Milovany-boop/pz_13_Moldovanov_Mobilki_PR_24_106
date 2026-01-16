@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GoRacing</string>
+    <string name="start_button">START</string>
+    <string name="player1">PLAYER 1</string>
+    <string name="player2">PLAYER 2</string>
+    <string name="mode_two_players">2 Players</string>
+    <string name="mode_one_player">1 Player</string>
+    <string name="progress_initial">0%</string>
+    <string name="progress_percent">%1$d%%</string>
+    <string name="draw">DRAW!</string>
+    <string name="player1_wins">PLAYER 1 WINS!</string>
+    <string name="player2_wins">PLAYER 2 WINS!</string>
+    <string name="computer_wins">COMPUTER WINS!</string>
+</resources>
