@@ -69,11 +69,11 @@ class MainActivity : AppCompatActivity() {
 
         modeSwitch.setOnCheckedChangeListener { _, isChecked ->
             if (isChecked) {
-                // Режим одного игрока
+
                 updateStartButtonText(" (1 PLAYER)")
                 player2Button.visibility = View.GONE
             } else {
-                // Режим двух игроков
+
                 updateStartButtonText(" (2 PLAYERS)")
                 player2Button.visibility = View.VISIBLE
             }
@@ -97,7 +97,7 @@ class MainActivity : AppCompatActivity() {
             if (!modeSwitch.isChecked) {
                 player2Button.visibility = View.VISIBLE
             } else {
-                // Запуск AI для компьютера (зеленая машина)
+
                 startAI()
             }
 
@@ -126,7 +126,7 @@ class MainActivity : AppCompatActivity() {
         aiRunnable = object : Runnable {
             override fun run() {
                 if (gameStarted) {
-                    car2Position += 8 // Постоянная скорость AI
+                    car2Position += 8
                     updateCarPositions()
                     checkWinner()
 
@@ -140,14 +140,14 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun updateCarPositions() {
-        // Получаем ширину дорожки
+
         val trackWidth = findViewById<View>(R.id.track1).width - car1.width - 40
 
-        // Обновляем позиции машин
+
         car1.translationX = (car1Position.toFloat() / FINISH_LINE) * trackWidth
         car2.translationX = (car2Position.toFloat() / FINISH_LINE) * trackWidth
 
-        // Обновляем прогресс
+
         val progress1 = (car1Position * 100 / FINISH_LINE).coerceAtMost(100)
         val progress2 = (car2Position * 100 / FINISH_LINE).coerceAtMost(100)
 
@@ -177,7 +177,7 @@ class MainActivity : AppCompatActivity() {
             player1Button.visibility = View.GONE
             player2Button.visibility = View.GONE
 
-            // Останавливаем AI
+
             aiRunnable?.let { handler.removeCallbacks(it) }
         }
     }
@@ -195,13 +195,13 @@ class MainActivity : AppCompatActivity() {
         startButton.isEnabled = true
         startButton.text = getString(R.string.start_button)
 
-        // Останавливаем AI
+
         aiRunnable?.let { handler.removeCallbacks(it) }
     }
 
     override fun onDestroy() {
         super.onDestroy()
-        // Очищаем handler при уничтожении активности
+
         handler.removeCallbacksAndMessages(null)
     }
 }

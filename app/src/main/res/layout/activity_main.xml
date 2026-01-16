@@ -7,7 +7,7 @@
     android:background="@drawable/background_game"
     tools:context=".MainActivity">
 
-    <!-- Заголовок игры -->
+
     <TextView
         android:id="@+id/titleText"
         android:layout_width="wrap_content"
@@ -19,9 +19,7 @@
         android:textSize="36sp"
         android:textStyle="bold" />
 
-    <!-- Дорожка для первой машины (фиолетовой) -->
 
-    <!-- Дорожка для второй машины (зеленой) -->
     <RelativeLayout
         android:id="@+id/track1"
         android:layout_width="match_parent"
@@ -31,7 +29,7 @@
         android:background="#333333"
         android:padding="10dp">
 
-        <!-- Фиолетовая машина -->
+
         <ImageView
             android:id="@+id/car1"
             android:layout_width="60dp"
@@ -41,7 +39,7 @@
             android:contentDescription="Purple car"
             android:src="@drawable/car_purple" />
 
-        <!-- Прогресс машины 1 -->
+
         <TextView
             android:id="@+id/car1Progress"
             android:layout_width="wrap_content"
@@ -64,7 +62,7 @@
         android:background="#333333"
         android:padding="10dp">
 
-        <!-- Зеленая машина -->
+
         <ImageView
             android:id="@+id/car2"
             android:layout_width="60dp"
@@ -74,7 +72,7 @@
             android:contentDescription="Green car"
             android:src="@drawable/car_green" />
 
-        <!-- Прогресс машины 2 -->
+
         <TextView
             android:id="@+id/car2Progress"
             android:layout_width="wrap_content"
@@ -87,9 +85,6 @@
             android:textSize="16sp" />
     </RelativeLayout>
 
-    <!-- Финишная линия -->
-
-    <!-- Кнопка старта -->
 
     <ImageView
         android:id="@+id/finishLine"
@@ -113,7 +108,7 @@
         android:textColor="#FFFFFF"
         android:textSize="20sp" />
 
-    <!-- Кнопка для игрока 1 (фиолетовая машина) -->
+
     <Button
         android:id="@+id/player1Button"
         android:layout_width="150dp"
@@ -126,7 +121,7 @@
         android:textColor="#FFFFFF"
         android:visibility="gone" />
 
-    <!-- Кнопка для игрока 2 (зеленая машина) -->
+
     <Button
         android:id="@+id/player2Button"
         android:layout_width="150dp"
@@ -139,7 +134,7 @@
         android:textColor="#FFFFFF"
         android:visibility="gone" />
 
-    <!-- Результат -->
+
     <TextView
         android:id="@+id/resultLabel"
         android:layout_width="wrap_content"
@@ -152,7 +147,7 @@
         android:textStyle="bold"
         android:visibility="gone" />
 
-    <!-- Переключатель режима игры -->
+
     <ToggleButton
         android:id="@+id/modeSwitch"
         android:layout_width="wrap_content"
